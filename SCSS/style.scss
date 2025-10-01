@@ -1,0 +1,49 @@
+$color-red: red;
+$color-blue: blue;
+$color-white: white;
+$color-black: black;
+$color-gray: gray;
+
+%button {
+    background: rgb(241, 237, 237);
+    color: $color-black;
+    border: 0;
+    padding: 10px 30px;
+    border-radius: 5px;
+}
+
+.button--red {
+    @extend %button;
+    background: $color-red;
+    color: $color-white;
+}
+
+.button--blue {
+    @extend %button;
+    background: $color-blue;
+    color: $color-white;
+}
+
+.nav {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    margin: 0;
+
+    &__item {
+        margin: 0 15px;
+    }
+
+    &__link {
+        text-decoration: none;
+        color: $color-black;
+        &--active {
+            color: $color-red;
+            font-weight: bold;
+        }
+    }
+    &--disabled{
+        color: $color-gray;
+        pointer-events: none;
+    }
+}

@@ -1,0 +1,41 @@
+.button--blue, .button--red {
+  background: rgb(241, 237, 237);
+  color: black;
+  border: 0;
+  padding: 10px 30px;
+  border-radius: 5px;
+}
+
+.button--red {
+  background: red;
+  color: white;
+}
+
+.button--blue {
+  background: blue;
+  color: white;
+}
+
+.nav {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  margin: 0;
+}
+.nav__item {
+  margin: 0 15px;
+}
+.nav__link {
+  text-decoration: none;
+  color: black;
+}
+.nav__link--active {
+  color: red;
+  font-weight: bold;
+}
+.nav--disabled {
+  color: gray;
+  pointer-events: none;
+}
+
+/*# sourceMappingURL=style.css.map */
